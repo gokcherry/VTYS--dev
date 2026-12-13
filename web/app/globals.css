@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Uygulama genelinde kullanılan özel sınıflar — yumuşak (soft) mavi tema */
+@utility kart { @apply rounded-xl border border-[#dce6f2] bg-white shadow-[0_1px_3px_rgba(45,85,140,0.05)]; }
+@utility kart-baslik { @apply border-b border-[#e8f0fa] bg-[#f8fbff] px-5 py-3.5 text-[14px] font-semibold tracking-[-0.01em] text-[#22364f]; }
+@utility girdi { @apply w-full rounded-lg border border-[#cddced] bg-white px-3 py-2 text-[14px] leading-5 text-[#1e2f44] outline-none transition placeholder:text-[#96a9bf] focus:border-[#6899dc] focus:ring-2 focus:ring-[#e2eefb]; }
+@utility etiket { @apply mb-1.5 block text-[12px] font-medium tracking-[0.01em] text-[#566c85]; }
+@utility btn { @apply inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-lg px-4 py-2 text-[13.5px] font-medium leading-5 transition disabled:cursor-not-allowed disabled:opacity-50; }
+@utility btn-ana { @apply btn bg-[#4f83cc] text-white shadow-xs hover:bg-[#3f72ba]; }
+@utility btn-ikincil { @apply btn border border-[#cddced] bg-white text-[#2f4763] hover:bg-[#f2f7fd]; }
+@utility btn-tehlike { @apply btn bg-[#fef1f2] text-[#be4352] hover:bg-[#fde2e5]; }
+@utility btn-kucuk { @apply px-2.5 py-1 text-[12px]; }
+@utility link { @apply font-medium text-[#356cb8] hover:text-[#234f8c] hover:underline; }
+@utility mono { @apply font-mono text-[12.5px] tabular-nums whitespace-nowrap; }
+@utility tablo {
+  @apply w-full text-left text-[13.5px] leading-5;
+  & th { @apply border-b border-[#dce6f2] bg-[#f5f9fe] px-4 py-3 text-[11.5px] font-semibold tracking-[0.03em] uppercase text-[#5c738e]; }
+  & td { @apply border-b border-[#eef4fb] px-4 py-3 text-[#26384f] tabular-nums; }
+  & tr:last-child td { @apply border-b-0; }
+  & tbody tr:hover td { @apply bg-[#f9fcff]; }
+}
